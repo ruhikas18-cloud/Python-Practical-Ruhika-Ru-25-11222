@@ -1,0 +1,44 @@
+[
+    {
+        "ID": "S101",
+        "Name": "Riya",
+        "Category": "CSE",
+        "Score": 85,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S102",
+        "Name": "Aman",
+        "Category": "AIML",
+        "Score": 92,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S105",
+        "Name": "Neha",
+        "Category": "IT",
+        "Score": 88,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S106",
+        "Name": "Arjun",
+        "Category": "CSE",
+        "Score": 76,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S108",
+        "Name": "Karan",
+        "Category": "AIML",
+        "Score": 95,
+        "Status": "Pass"
+    },
+    {
+        "ID": "S109",
+        "Name": "Anjali",
+        "Category": "CSE",
+        "Score": 72,
+        "Status": "Pass"
+    }
+]
